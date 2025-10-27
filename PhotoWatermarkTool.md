@@ -18,4 +18,4 @@
 在运行前请先安装所需依赖：
 
 ```bash
-pip install pillow piexif
+pip install pillow piexif exifread
